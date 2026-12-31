@@ -1,0 +1,1 @@
+1: przebudowa proporcji całej mapy wymaga przestawienia i obrócenia całych rejonów (odchyłki do ok. 800 m, jedna transformacja nie wystarcza) oraz przerobienia splinów, terenu i tras; nie da się tego zrobić wiarygodnie bez geometrii ulic z 2008 i podglądu w edytorze. Pliki mapy bez zmian, diagnoza w _vibe/inspirations/zadanie1-proporcje-mapy.md
