@@ -61,5 +61,19 @@
     "status": "archived",
     "createdAt": 1793314136717,
     "archivedAt": 1793314218935
+  },
+  {
+    "id": "39e0aba6-f7d2-4b73-979f-cd710c9a9747",
+    "title": "Popraw proporcje całej mapy",
+    "kind": "text",
+    "data": {
+      "text": "Zwróć uwagę na to jak naprawdę wyglądają te rejony i popraw rozmieszczenie ulic i obiektów na mapie. Zignoruj Nafaso Tower na mojej mapie, niech będzie tam gdzie jest."
+    },
+    "tileRange": null,
+    "pin": null,
+    "attachment": null,
+    "checked": true,
+    "status": "active",
+    "createdAt": 1798676984527
   }
 ]
