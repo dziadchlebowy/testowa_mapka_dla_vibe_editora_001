@@ -58,9 +58,10 @@
     },
     "attachment": null,
     "checked": false,
-    "status": "archived",
+    "status": "rejected",
     "createdAt": 1793314136717,
-    "archivedAt": 1793314218935
+    "rejectedComment": "przebudowa proporcji całej mapy wymaga przestawienia i obrócenia całych rejonów (odchyłki do ok. 800 m, jedna transformacja nie wystarcza) oraz przerobienia splinów, terenu i tras; nie da się tego zrobić wiarygodnie bez geometrii ulic z 2008 i podglądu w edytorze. Pliki mapy bez zmian, diagnoza w _vibe/inspirations/zadanie1-proporcje-mapy.md",
+    "rejectedAt": 1798764400825
   },
   {
     "id": "39e0aba6-f7d2-4b73-979f-cd710c9a9747",

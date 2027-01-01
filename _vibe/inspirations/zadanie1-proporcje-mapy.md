@@ -33,11 +33,3 @@ To dzisiejsze słupki, nie z 2008: błąd rzędu 100-200 m na punkt.
 2. Ustalić skalę 1:1 i punkt zaczepienia (Nowodwory, tam układ jest najbliższy prawdy).
 3. Po jednym odcinku na zadanie: Modlińska (Henryków - Żerań), potem most Grota, potem Marymont.
 4. Po każdym etapie w edytorze: teren, łączenia splinów, ścieżki, trasy i rozkłady (TTData).
-
-## Etap 2 (31.12.2026): mapa ZMIENIONA, tylko Modlińska / Tarchomin / Nowodwory
-- Pas y -3345..-2760 (globalnie, y = kafel*300 + lokalne) ściśnięty o 300 m, bez przystanków w środku.
-- Wszystko na południe przesunięte o +1 kafel (nazwy kafli, `global.cfg`, teren). NafasoTower zostaje na miejscu.
-- Splajny zachowują ID i połączenia (13540 styków sprawdzonych). Zaktualizowane TTData i przyczepienia do splajnów.
-- Usunięte `.rdy` przeliczonych kafli (OMSI wygeneruje je ponownie).
-- Do sprawdzenia w edytorze: Światowida i ukośna droga w pasie, okolice NafasoTower, mapa świetlna (LM) przy szwie.
-- Dalej za długie: Henryków - Obrazkowa (ok. 500 m) i kierunek Modlińskiej (obrót).
